@@ -13,7 +13,10 @@ function App() {
 
 
           <button
-            onClick={() => setColor("red")}
+            onClick={() => setColor("red")}  // why we have written like this  onClick={() => setColor("red")} because
+            // onClick method expects that we are passing the function but if we write only like this onClick={ setColor("red")}
+            // this is the reference only . while using this we cannnot pass the parameter  so for passing the parameter we write like 
+            // this onClick={() => setColor("red")}
             className="outline-none px-4 py-1 text-white rounded-full shadow-lg"
             style={{ backgroundColor: "red" }}>
             Red
